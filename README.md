@@ -2,8 +2,6 @@
 
   <!-- <img src="./ascii.svg" width="460" alt="Krish Khare"/> -->
 
-  <img src="./stats.svg" width="620" alt="GitHub contributions"/>
-
   <a href="https://krishkhare.vercel.app"><strong><font color="#6176ff">Portfolio</font></strong></a>
   ·
   <a href="https://github.com/krishkods"><strong><font color="#6176ff">GitHub</font></strong></a>
