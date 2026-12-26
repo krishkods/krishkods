@@ -125,8 +125,6 @@ An AI-powered debate experience built around multi-turn conversations and contex
 
 <div align="center">
 
-  <img src="./streak.svg" width="620" alt="GitHub streak"/>
-
   <img src="./langs.svg" width="620" alt="Top programming languages"/>
 
   <img src="./year.svg" width="620" alt="GitHub activity over the last year"/>
