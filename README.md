@@ -121,16 +121,6 @@ An AI-powered debate experience built around multi-turn conversations and contex
   </tr>
 </table>
 
-<img src="./hd-stats.svg" width="620" alt="GitHub stats"/>
-
-<div align="center">
-
-  <img src="./langs.svg" width="620" alt="Top programming languages"/>
-
-  <img src="./year.svg" width="620" alt="GitHub activity over the last year"/>
-
-</div>
-
 <div align="center">
   <sub><strong>Building products, tools & things that shouldn't exist yet.</strong></sub>
 </div>
