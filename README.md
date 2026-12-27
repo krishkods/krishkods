@@ -46,7 +46,7 @@ I enjoy taking ideas from concept to production: building the first version, tes
   </samp>
 </p>
 
-### 🟦 <a href="https://photobid.space"><font color="#58A6FF">PhotoBid - Image Bidding Platform</font></a>
+### 🟦 <a href="https://github.com/krishkods/photobid"><font color="#58A6FF">PhotoBid - Image Bidding Platform</font></a>
 
 <sup><code>Next.js</code> <code>TypeScript</code> <code>MongoDB Atlas</code> <code>Cloudflare R2</code> <code>Dodo Payments</code></sup>
 
@@ -81,12 +81,12 @@ An AI-powered debate experience built around multi-turn conversations and contex
 <table>
   <tr>
     <td width="50%">
-      <a href="https://photobid.space">
+      <a href="https://github.com/krishkods/photobid">
         <img src="./assets/projects/photobid.png" width="100%" alt="PhotoBid preview"/>
       </a>
       <p>
-        <strong><a href="https://photobid.space">PhotoBid</a></strong><br/>
-        <sub>Social photo platform · Live</sub>
+        <strong><a href="https://github.com/krishkods/photobid">PhotoBid</a></strong><br/>
+        <sub>Social photo platform</sub>
       </p>
     </td>
     <td width="50%">
