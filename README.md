@@ -24,7 +24,7 @@
   </strong>
 </p>
 
-Based in Bangalore, India. I build products, AI infrastructure, and backend systems from the ground up.
+Based in Jhansi, India. I build products, AI infrastructure, and backend systems from the ground up.
 
 I enjoy taking ideas from concept to production: building the first version, testing it with real users, and improving what works. My current focus is AI memory infrastructure, backend engineering, and independent products.
 
